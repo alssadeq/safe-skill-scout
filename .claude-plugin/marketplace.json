@@ -1,0 +1,15 @@
+{
+  "name": "safe-skill-scout",
+  "owner": { "name": "alssadeq", "url": "https://github.com/alssadeq" },
+  "plugins": [
+    {
+      "name": "safe-skill-scout",
+      "source": "./",
+      "description": "Find top-rated and new Claude skills on GitHub, security-scan them, install only the safe ones, and get an Arabic report.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["skills", "security", "supply-chain", "prompt-injection", "arabic"],
+      "skills": ["./skills/safe-skill-scout"]
+    }
+  ]
+}
